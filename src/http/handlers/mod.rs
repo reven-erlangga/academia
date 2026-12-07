@@ -1,0 +1,15 @@
+pub mod attachments;
+pub mod auth;
+pub mod certificates;
+pub mod comments;
+pub mod courses;
+pub mod dashboard;
+pub mod enrollments;
+pub mod grades;
+pub mod grading;
+pub mod learn;
+pub mod passwords;
+pub mod profile;
+pub mod quiz_attempts;
+pub mod quizzes;
+pub mod welcome;
